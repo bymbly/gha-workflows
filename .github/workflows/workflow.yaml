@@ -15,8 +15,8 @@ concurrency:
 jobs:
   prettier-format-check:
     name: Format Check
-    uses: bymbly/gha-workflows/.github/workflows/prettier-format-check.yaml@25f5a9109a18f15a4fce8d283cb5ffcdd3c00b12 # main
+    uses: bymbly/gha-workflows/.github/workflows/prettier-format-check.yaml@ee0913b15f97d34b6f6643395196ddd0675eb5c1 # main
 
   markdown-lint-check:
     name: Lint Check
-    uses: bymbly/gha-workflows/.github/workflows/markdown-lint-check.yaml@25f5a9109a18f15a4fce8d283cb5ffcdd3c00b12 # main
+    uses: bymbly/gha-workflows/.github/workflows/markdown-lint-check.yaml@ee0913b15f97d34b6f6643395196ddd0675eb5c1 # main
