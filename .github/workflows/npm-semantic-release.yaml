@@ -43,7 +43,7 @@ jobs:
           fetch-depth: 0
 
       - name: Setup Node.js
-        uses: bymbly/gha-workflows/.github/actions/setup-node@727f8eefdbe81d6ef9d18af387403358d72ba45e # main
+        uses: bymbly/gha-workflows/.github/actions/setup-node@b9c8e4c16aa6e41958e3592b2b9fb0c3e83c9566 # main
         with:
           node-version: ${{ inputs.node-version }}
           cache: ${{ inputs.cache-dependency-manager }}
