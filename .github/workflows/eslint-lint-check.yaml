@@ -33,7 +33,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Setup Node.js
-        uses: bymbly/gha-workflows/.github/actions/setup-node@fd8bb1f35bfb901ac3b4ef7c2c5521cf4a862025 # main
+        uses: bymbly/gha-workflows/.github/actions/setup-node@a53f7e74883ebf416ea9c97fcd6b389d3de8db21 # main
         with:
           node-version: ${{ inputs.node-version }}
           cache: ${{ inputs.cache-dependency-manager }}
